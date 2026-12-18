@@ -1,0 +1,186 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f1ec;
+    color: #2f3632;
+    font-family: 'Inter', sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cabecalho {
+    padding: 25px 0;
+    border-bottom: 1px solid #e2ddd5;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo strong {
+    display: block;
+    font-family:'Playfair Display', serif;
+    font-size: 1.2rem;
+}
+
+.logo span {
+    font-size: 0.75rem;
+    color: #6b706c;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #4a504c;
+    margin: 0 15px;
+    font-size: 0.9rem;
+}
+
+.btn-escuro {
+    background-color: #6b8777;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 0.9rem;
+}
+
+.hero {
+    padding: 60px 0;
+}
+
+.hero-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.subtitulo-topo {
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    color: #7a7f7b;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.hero-texto h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.2rem;
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-texto h1 em {
+    font-style: italic;
+}
+
+.descricao-principal {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #4a504c;
+    margin-bottom: 15px;
+}
+
+.descricao-secundaria {
+    font-size: 0.95rem;
+    color: #6b706c;
+    margin-bottom: 30px;
+}
+
+.botoes-acao {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.btn-terracota {
+    background-color: #b56552; 
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.btn-link {
+    color: #2f3632;
+    text-decoration: none;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 3px;
+}
+
+.hero-imagem {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.moldura-arco {
+    width: 340px;
+    height: 420px;
+    background-color: #d8e0db;
+    /* O segredo do formato de arco está aqui: */
+    border-radius: 170px 170px 0 0; 
+    padding: 15px;
+    overflow: hidden;
+}
+
+.moldura-arco img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 160px 160px 0 0;
+}
+
+.legenda-foto {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.legenda-foto strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+}
+
+.legenda-foto span {
+    font-size: 0.8rem;
+    color: #6b706c;
+}
+
+.btn-terracota:hover {
+  background-color: #6b706c;
+  transition: 0.3s; 
+}
+
+.rayssinha {
+    background-color: #b56552;
+    color: #e2ddd5;
+}
+
+.container{
+      font-family: 'Playfair Display', serif;
+}
+
+.rodape-creditos {
+    text-align: center;
+margin-top: 40px;
+padding: 20px;
+}

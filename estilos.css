@@ -1,0 +1,99 @@
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e8e4df; 
+  color: #3a3837;
+   font-family: 'Playfair Display', serif;
+}
+
+.secao-como-funciona {
+  padding: 80px 20px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.coluna-esquerda {
+  flex: 1;
+}
+
+.subtitulo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #7d7975;
+  margin-bottom: 18px;
+}
+
+.linha {
+  width: 22px;
+  height: 1px;
+  background-color: #a89f99;
+}
+
+.titulo-principal {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 42px;
+  font-weight: normal;
+  line-height: 1.15;
+  color: #2f2d2c;
+  margin-bottom: 35px;
+}
+
+.titulo-principal .destaque {
+  color: #b0787b;
+}
+
+.caixa-imagem img {
+  width: 100%;
+  max-width: 380px;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.coluna-direita {
+  flex: 1.2;
+  padding-top: 25px;
+}
+
+.passo {
+  display: flex; 
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.numero {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 16px;
+  color: #a39a93;
+  min-width: 24px;
+  padding-top: 3px;
+}
+
+.texto-passo h2 {
+   font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: normal;
+  color: #2f2d2c;
+  margin-bottom: 8px;
+}
+
+.texto-passo p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #6e6a66;
+}
